@@ -1,0 +1,38 @@
+# agent-design
+#
+# Copyright: 2026, Lucas Jahier - Stratorys
+# License: Mozilla Public License v2.0 (MPL v2.0)
+# SPDX-License-Identifier: MPL-2.0
+
+[package]
+name = "agent-design"
+version = "0.1.0"
+edition = "2024"
+license = "MPL-2.0"
+
+[dependencies]
+async-trait = "0.1.89"
+dotenvy = "0.15.7"
+reqwest = { version = "0.13.4", features = ["json", "native-tls", "query"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.150"
+thiserror = "2.0.18"
+tokio = { version = "1.52.3", features = ["full"] }
+
+[lints.clippy]
+complexity = { level = "deny", priority = -1 }
+pedantic   = { level = "deny", priority = -1 }
+perf       = { level = "deny", priority = -1 }
+style      = { level = "deny", priority = -1 }
+suspicious = { level = "deny", priority = -1 }
+
+allow_attributes_without_reason = "deny"
+missing_assert_message = "deny"
+multiple_crate_versions = "allow"
+self_named_module_files = "deny"
+semicolon_outside_block = "deny"
+single_char_lifetime_names = "deny"
+str_to_string = "deny"
+undocumented_unsafe_blocks = "deny"
+unseparated_literal_suffix = "deny"
+unwrap_used = "deny"
